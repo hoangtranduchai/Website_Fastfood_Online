@@ -1,0 +1,9 @@
+# File bien dich Eclipse & Java
+build/
+*.class
+
+# File workspace & he dieu hanh
+.metadata/
+.DS_Store
+Thumbs.db
+*.log
