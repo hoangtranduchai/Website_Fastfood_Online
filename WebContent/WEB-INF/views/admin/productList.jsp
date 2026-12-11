@@ -30,7 +30,7 @@
     <div class="alert alert-error"><%= flashError %></div>
 <% } %>
 
-<!-- Tim kiem GET theo tieu chi Radio (chuan bai giang timkiem.php) -->
+<!-- Tim kiem GET theo tieu chi Radio -->
 <form class="filter-bar" action="<%= ctx %>/admin/products" method="get">
     <label><input type="radio" name="criteria" value="name" <%= "name".equals(criteria) ? "checked" : "" %>> Tên món</label>
     <label><input type="radio" name="criteria" value="category" <%= "category".equals(criteria) ? "checked" : "" %>> Danh mục</label>
