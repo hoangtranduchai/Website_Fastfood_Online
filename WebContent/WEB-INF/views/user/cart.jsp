@@ -7,9 +7,15 @@
     Double totalAmount = (Double) request.getAttribute("totalAmount");
     if (totalAmount == null) totalAmount = 0.0;
     String msg = request.getParameter("msg");
+    String flashError = (String) session.getAttribute("flashError");
+    session.removeAttribute("flashError");
 %>
 
 <h2 class="page-title">Giỏ hàng của bạn</h2>
+
+<% if (flashError != null) { %>
+    <div class="alert alert-error"><%= flashError %></div>
+<% } %>
 
 <% if ("added".equals(msg)) { %>
     <div class="alert alert-success">Đã thêm món ăn vào giỏ hàng!</div>
