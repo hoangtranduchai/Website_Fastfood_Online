@@ -1,4 +1,4 @@
-# Website Fastfood Online — Đồ án môn Công nghệ Web (Đại học Bách Khoa Đà Nẵng)
+# Website Fastfood Online — Đồ án môn Công nghệ Web (Trường Đại học Bách Khoa Đà Nẵng)
 
 Website bán đồ ăn nhanh trực tuyến xây dựng bằng **Java JSP-Servlet theo mô hình MVC** (3 vai trò: `guest`, `user`, `admin`).
 
